@@ -1,15 +1,11 @@
-Here you can find any information regarding HOSCY, including some helpful guides!
-
-# Quickstart Guide
-
-## Installation
+# Installation
 1. Download the ZIP file for HOSCY
 2. Unpack it and start the executable
 3. If needed install .NET Runtime *(It should ask you to)*
 4. Allow firewall and make sure your antivirus is not complaining
 5. You are set up, HOSCY is ready to go!
 
-## Extra steps I recommend
+# Extra steps I recommend
 I highly recommend immediately switching from the "Windows Recognizer" to the "Vosk AI Recognizer" as it is much better. 
 1. Download an AI model **[here](https://alphacephei.com/vosk/models)**
 	- If you have 5/6 GB of RAM you don't need I recommend going for **[vosk-model-en-us-0.22](https://alphacephei.com/vosk/models/vosk-model-en-us-0.22.zip)**
@@ -19,7 +15,7 @@ I highly recommend immediately switching from the "Windows Recognizer" to the "V
 3. Go to the "Speech" Page and pick the folder all the files are in under the option "Vosk file path"
 4. That's it. Starting these usually takes a while so make sure you set the correct microphone
 
-## UI pages
+# UI pages
 HOSCY has multiple "pages" with different settings and usages
 - **Main** contains all your information and allows you to quickly mute, clear and stop recognition
 - **Input** features a manual input box with configurable presets
@@ -29,7 +25,7 @@ HOSCY has multiple "pages" with different settings and usages
 - **OSC** lets you control your OSC parameters and routing
 - **Config** mostly includes logging information
 
-## Things I recommend checking out
+# Things I recommend checking out
 - **Shortcuts and Replacements** on the "Speech" page let you replace words with other words and let you trigger commands. Replacement looks for certain words and replaces them with others and Shortcuts does the same but replaces the entire message instead
 - **Voice Commands** allow you to do things like clearing your textbox with "clear" or control your currently playing media with "media skip", "media pause", "media resume" and more
 - **Media Display** display what you are currently listening to above your head *(on output page)*

@@ -34,5 +34,7 @@ HOSCY has multiple "pages" with different settings and usages
 - **OSC Parameters** let you control HOSCY via your avatars radial
 
 # Video Example
+
 https://user-images.githubusercontent.com/89483951/191860517-7fae7313-4348-4227-9f10-766a03433bc5.mov
+
 *Video provided by Sky*

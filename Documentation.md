@@ -102,6 +102,10 @@ Commands get run after replacements and are mostly hard-coded, they only trigger
 	- **Info:** "Info" / "Current" / "Now" / "Status"
 -  **OSC** can also executed and sent via commands, how to use this can be learnt **[here](#osc-commands)**
 
+## Hotkeys
+Currenrly there is only one Hotkey:
+- **Toggle recognition:** Alt+M
+
 ## OSC Commands
 OSC Commands are an integrated feature to quickly trigger OSC with a single voice command or simply through the manual input box, to find out how commands work, see **[here](#commands-and-replacements)**
 

@@ -1,7 +1,7 @@
 # Installation
 1. Download the ZIP file for HOSCY
 2. Unpack it and start the executable
-3. If needed install .NET Runtime *(It should ask you to)*
+3. If needed install **[.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime)** *(It should ask you to)*
 4. Allow firewall and make sure your antivirus is not complaining
 5. Turn on OSC in your radial menu in VRChat and rejoin the instance
 6. You are set up, HOSCY is ready to go!

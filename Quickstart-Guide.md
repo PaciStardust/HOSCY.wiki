@@ -4,7 +4,7 @@
 3. If needed install **[.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime)** *(It should ask you to)*
 4. Allow firewall and make sure your antivirus is not complaining
 5. Turn on OSC in your radial menu in VRChat and rejoin the instance
-6. You are set up, HOSCY is ready to go!
+6. HOSCY is ready to go, just press the button labeled "Stopped" to start recognition
 
 # Extra steps I recommend
 I highly recommend immediately switching from the "Windows Recognizer" to the "Vosk AI Recognizer" as it is much better. 
@@ -13,8 +13,9 @@ I highly recommend immediately switching from the "Windows Recognizer" to the "V
 	- Otherwise use the weaker version with way less RAM usage **[vosk-model-en-us-0.22-lgraph](https://alphacephei.com/vosk/models/vosk-model-en-us-0.22-lgraph.zip)**
 	- Alternatively you could also go for a middle ground with **[vosk-model-en-us-daanzu-20200905](https://alphacephei.com/vosk/models/vosk-model-en-us-daanzu-20200905.zip)**
 2. Unzip the files
-3. Go to the "Speech" Page and pick the folder all the files are in under the option "Vosk file path"
-4. That's it. Starting these usually takes a while so make sure you set the correct microphone
+3. Go to the "Speech" Page and press the button "Edit list" next to the "Vosk Model" dropdown
+4. Add the path of the folder containing all files, close the window and select the model in the dropdown
+5. That's it. Starting these usually takes a while so make sure you set the correct microphone
 
 # UI pages
 HOSCY has multiple "pages" with different settings and usages

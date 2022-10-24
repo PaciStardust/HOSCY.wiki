@@ -36,3 +36,5 @@ HOSCY has multiple "pages" with different settings and usages
 
 # Video Example
 https://youtu.be/cloO69Ty8U0
+
+The section about adding the filepath has changed, please refer to steps above for that

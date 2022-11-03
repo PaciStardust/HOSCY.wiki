@@ -155,6 +155,7 @@ The command then follows this pattern:
 -  **IP and Address** ***(Optional)*** is the override for the target location
 	- If this parameter is not used, the default values from the **[OSC page](#pages---osc)** are used
 	- Examples: `127.0.0.1:9001` and `192.168.0.1:9000`
+        - Alternatively "self" can be used instead of providing an IP and Port to send to self
 - **Waiting** ***(Optional)*** is a value that can be added at the end of a command to delay the execution of the next in the chain
 	- Usage is `w[value]` where `[value]` is replaced by a time in milliseconds
 	- Examples: `w100` and `w5000`

@@ -1,3 +1,4 @@
+
 # Pages
 ## Pages - Main
 The main page is a small utility page mostly aimed towards displaying all the information about the current state of the app
@@ -154,8 +155,8 @@ The command then follows this pattern:
 	- **Strings** have the indicator `[s]` and their value can be any string. The value must be surrounded by quotes like this: `"Hello World!"` or it will not be recognized
 -  **IP and Address** ***(Optional)*** is the override for the target location
 	- If this parameter is not used, the default values from the **[OSC page](#pages---osc)** are used
+	- Alternatively `self` or an **[OscQuery endpoint](#oscquery)** name can be used for direct targeting
 	- Examples: `127.0.0.1:9001` and `192.168.0.1:9000`
-        - Alternatively "self" can be used instead of providing an IP and Port to send to self
 - **Waiting** ***(Optional)*** is a value that can be added at the end of a command to delay the execution of the next in the chain
 	- Usage is `w[value]` where `[value]` is replaced by a time in milliseconds
 	- Examples: `w100` and `w5000`
@@ -172,6 +173,16 @@ Those filters are kept relatively simple and are just a line of text. If the add
 ### Internal Endpoints
 Additionally there is also some internal endpoints that can be used.
 Some of these are specifically targeted towards VRChat input, like buttons for skipping, muting the recognizer or indicating if the recognizer is muted. But you can also access TTS, **[Messages and Notifications](#messages-and-notifications)** with them.
+
+## OSC Parameter Counters
+Any parameter that sends a singular `Bool` value can be counted by adding a counter for it on the **[OSC page](#pages---osc)** using the "Edit Counters" button. The counter increases whenever a `True` is received by HOSCY.
+
+Parameters must be added using their full address. *(For example: `/avatar/parameters/MuteSelf` to count times you've muted in VRChat)*
+
+Counter increases being displayed as **[notifications](#messages-and-notifications)** can also be enabled.
+
+## OscQuery
+HOSCY supports VRChat's OscQuery, advertising itself to other services. This allows for easier communication with other Services, aswell as easier targeting for OSC Commands. A list of all connected services can be found on the **[OSC page](#pages---osc)** using the "Display Services" button.
 
 ## Speech Recognition
 HOSCY has many different ways of recognizing speech (found on the **[speech page](#pages---speech)**, each single one has benefits and drawbacks:

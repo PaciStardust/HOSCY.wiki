@@ -90,7 +90,7 @@ Replacements can be found on the **[speech page](#pages---speech)**, they execut
 - **Noise filters** remove certain words at the start and end of a message *("the I like..." => "I like..")*
 - **Replacements** replace a snippet of a message with some other text *("hi" => "hello")*
 - **Shortcuts** replace an entire message with some other text *("cat" => "I love cats")*
-- **File path** can be provided to read text from a file instead, this can be provided as raw text
+- **File path** can be provided to read text from a file instead, this can be provided as raw text starting with `[file]`
 
 ### Commands
 Commands get run after replacements and are mostly hard-coded, they only trigger when sent as their own message:

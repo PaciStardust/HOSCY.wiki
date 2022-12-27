@@ -31,6 +31,7 @@ HOSCY has multiple "pages" with different settings and usages
 - **Shortcuts and Replacements** on the "Speech" page let you replace words with other words and let you trigger commands. Replacement looks for certain words and replaces them with others and Shortcuts does the same but replaces the entire message instead
 - **Voice Commands** allow you to do things like clearing your textbox with "clear" or control your currently playing media with "media skip", "media pause", "media resume" and more
 - **Media Display** display what you are currently listening to above your head *(on output page)*
+- **AFK Timer and Counters** Display how long you've been AFK and count parameters
 - **OSC Commands** let you control OSC parameters using for example your voice
 - **OSC Parameters** let you control HOSCY via your avatars radial
 

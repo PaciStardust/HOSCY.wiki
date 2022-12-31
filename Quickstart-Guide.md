@@ -13,7 +13,7 @@ I highly recommend immediately switching from the "Windows Recognizer" to the "V
 	- Otherwise use the weaker version with way less RAM usage **[vosk-model-en-us-0.22-lgraph](https://alphacephei.com/vosk/models/vosk-model-en-us-0.22-lgraph.zip)**
 	- Alternatively you could also go for a middle ground with **[vosk-model-en-us-daanzu-20200905](https://alphacephei.com/vosk/models/vosk-model-en-us-daanzu-20200905.zip)**
 2. Unzip the files
-3. Go to the "Speech" Page and press the button "Edit list" next to the "Vosk Model" dropdown
+3. Go to the "Speech" Page and press the button "Edit list" next to the "Vosk Model" dropdown OR drag the unzipped model into the "model" folder in the "config" folder (If it does not exist, start up the application once), this will make it automatically load the next time the app is started
 4. Add the path of the folder containing all files, close the window and select the model in the dropdown
 5. That's it. Starting these usually takes a while so make sure you set the correct microphone
 
@@ -36,6 +36,6 @@ HOSCY has multiple "pages" with different settings and usages
 - **OSC Parameters** let you control HOSCY via your avatars radial
 
 # Video Example
-https://youtu.be/cloO69Ty8U0
+https://youtu.be/hbMl33J_kYs
 
 The section about adding the filepath has changed, please refer to steps above for that

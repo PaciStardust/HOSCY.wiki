@@ -1,4 +1,5 @@
 
+
 # Pages
 ## Pages - Main
 The main page is a small utility page mostly aimed towards displaying all the information about the current state of the app
@@ -101,6 +102,7 @@ Commands get run after replacements and are mostly hard-coded, they only trigger
 	- **Skip:** "Next" / "Skip"
 	- **Rewind:** "Back" / "Rewind"
 	- **Info:** "Info" / "Current" / "Now" / "Status"
+     - **Toggle:** "Toggle"
 -  **OSC** can also executed and sent via commands, how to use this can be learnt **[here](#osc-commands)**
 
 ## Hotkeys

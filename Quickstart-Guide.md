@@ -1,7 +1,7 @@
 # Installation
 1. Download the ZIP file for HOSCY
 2. Unpack it and start the executable
-3. If needed install **[.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime)** *(It should ask you to)*
+3. If asked to, install **[.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime)** *(Please use the DESKTOP version, it will not work otherwise, x64 for 64 Bit, and x86 for 32 Bit systems)*
 4. Allow firewall and make sure your antivirus is not complaining
 5. Turn on OSC in your radial menu in VRChat and rejoin the instance
 6. HOSCY is ready to go, just press the button labeled "Stopped" to start recognition

@@ -1,5 +1,3 @@
-
-
 # Pages
 ## Pages - Main
 The main page is a small utility page mostly aimed towards displaying all the information about the current state of the app
@@ -229,13 +227,14 @@ Ill be explaining the function of every parameter with the **[Azure cognitive se
 - **Headers:** These are the headers your request must include, these usually contain some kind of API key to authenticate your connection
 	- Examples: `Ocp-Apim-Subscription-Key : <Key>` and `Ocp-Apim-Subscription-Region : northeurope`
 	- The example above not only contains a key but a region
-- **JSON** ***(Translation only)*****:** This is the JSON data sent to the API
-	- Example: `[{ "Text" : "[T]" }]`
-	- The example above contains the token `[T]`, this automatically gets replaced with the text that the API will translate
-- **Content Type** ***(Speech recognition only)*****:** This is the content type for the raw audio data sent over to the API, most services usually provide what you have to set it as
-	- Example: `audio/wav; codecs=audio/pcm; samplerate=16000`
+- **Content Type:** This is the content type for the raw audio data or translation data sent over to the API, most services usually provide what you have to set it as
+	- Example: `audio/wav; codecs=audio/pcm; samplerate=16000` or `application/json`
 	- The any-API recognizer records audio clips at a sample rate of `16000`, is `mono` channel, and uses `wav` as it's format
 	- The example above is used for Azure's recognition as a side note
+- **Content** ***(Translation only)*****:** This is the data sent to the API
+	- Example: `[{ "Text" : "[T]" }]` or `text=[T]&target_lang=DE`
+	- The example above contains the token `[T]`, this automatically gets replaced with the text that the API will translate
+- **Authorization Header:** This is the authorization header sent to the API, this will usually be labeled "Authorization" in the API docs
 
 ### Preset Examples
 Here are the preset configurations I used for testing.
@@ -245,10 +244,11 @@ Here are the preset configurations I used for testing.
 Name: Azure Translation (DE)
 URL: https://api.cognitive.microsofttranslator.com/translate?api-version=3.0&to=de
 Result Name: text
-Headers: [Ocp-Apim-Subscription-Key : <Key>], [Ocp-Apim-Subscription-Region : northeurope]
 Timeout: 3000
-Content Type:
-JSON: [{"Text" : "[T]"}]
+Content Type: application/json
+Content: [{"Text" : "[T]"}]
+Headers: [Ocp-Apim-Subscription-Key : <Key>], [Ocp-Apim-Subscription-Region : northeurope]
+Authorization Header:
 ```
 
 **[Azure cognitive services - Recognition](https://azure.microsoft.com/en-us/services/cognitive-services/)**
@@ -256,10 +256,23 @@ JSON: [{"Text" : "[T]"}]
 Name: Azure Recognition
 URL: https://northeurope.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=en-US
 Result Name: DisplayText
-Headers: [Ocp-Apim-Subscription-Key : <Key>], [Accept : true]
 Timeout: 3000
 Content Type: audio/wav; codecs=audio/pcm; samplerate=16000
-JSON:
+Content:
+Headers: [Ocp-Apim-Subscription-Key : <Key>], [Accept : true]
+Authorization Header:
+```
+
+**[DeepL - Translation](https://www.deepl.com/translator)**
+```
+Name: DeepL Translation (DE)
+URL: https://api-free.deepl.com/v2/translate
+Result Name: text
+Timeout: 3000
+Content Type: application/x-www-form-urlencoded
+Content: text=[T]&target_lang=DE
+Headers:
+Authorization Header: DeepL-Auth-Key <Key>
 ```
 
 # Extras

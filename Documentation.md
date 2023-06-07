@@ -11,14 +11,14 @@ After sending a message, hitting the send button again will allow you to fill th
 
 The right side contains the preset selector, here you can create and use presets for sending messages you might send often *(Something like a greeting for example)*
 
-Additional options like allowing the message to use **[translation](#api-preset-configuration)** or **[commands](#commands-and-replacements)** can be found on the speech page
+Additional options like allowing the message to use **[translation](#api-preset-configuration)** or **[shortcuts](#shortcuts-and-replacements)** can be found on the speech page
 
 ## Pages - Speech
 The speech page contains everything regarding speech recognition and a few options for the input page
 
 Starting the recognizer might freeze the program for a bit depending on the type of recognizer, this is normal. *If you are using an AI model, I highly recommend to monitor your RAM usage during startup*
 
-Here you can also configure your Commands and Replacements as well as the keyword for media control, information about this topic is located **[here](#commands-and-replacements)**
+Here you can also configure your Shortcuts and Replacements as well as the keyword for media control, information about this topic is located **[here](#shortcuts-and-replacements)**
 
 Picking a recognizer will usually gray out some options below as the **[selected recognizer](#speech-recognition)** will not be able to use the options chosen in that section
 
@@ -29,6 +29,8 @@ Here everything API related can be found, if you want to find out how to configu
 
 Please keep in mind that in order to see the changes made to these options, you usually have to reload whatever is using them. If you are using Translation, simply hit the "Reload" button. The recognition options require you to restart the recognizer if it is running
 
+This page also allows you to configure your media display
+
 ## Pages - Output
 This is the settings page for both the Textbox and Text-to-Speech, I will explain some more hard to explain options here to clarify what they do
 
@@ -36,15 +38,15 @@ This is the settings page for both the Textbox and Text-to-Speech, I will explai
 	- Dynamic timeout shows a message / notification not for a set amount of time, but for the time set in "Dynamic Timeout" multiplied for each 20 text characters being displayed
 - **Automatic clearing**
 	- Enabling these options will automatically clear the textbox when there is nothing more to display, use of this is recommended as it clears up confusion and makes the textbox not as annoying. After a clear the program cannot display any messages for 1 second
-- **Show media status**
-	- Displays a "now playing" **[notification](#messages-and-notifications)** when changing what you are listening to - This works using windows media so should capture any media, including Youtube
 - **Output speakers**
 	- This is not intended to be used with normal speakers but instead with a virtual audio cable, for more information please see **[here](#text-to-speech-output)**
 
 ## Pages - OSC
 Here all the options regarding OSC can be found. Just like with API and recognition, both **[routing](#osc-routing)** and the input port require hitting the little reload button to apply
 
-The output port and IP are used by almost all OSC data that is sent out and are also the default location for **[OSC Commands](#commands-and-replacements)**
+The output port and IP are used by almost all OSC data that is sent out and are also the default location for **[OSC Commands](#shortcuts-and-replacements)**
+
+You can also configure the AFK timer and Counter systems here
 
 ## Pages - Debug
 This contains all information in terms of logging and debugging, you can also chose for the program to display a console window with the logs, this requires a restart
@@ -70,19 +72,19 @@ Messages are used for **[speech recognition](#speech-recognition)** and **[manua
 
 **Messages** work in a queue, as many messages can be stored as needed, which will then be displayed consecutively
 
-There can only be a single **notification** at a time and if the last one has not been displayed yet, but a new notification is put into the system, the old one gets replaced. Notifications only get displayed after all messages have been sent to avoid them from interfering. Notifications are also not affected by **[commands and replacements](#commands-and-replacements)**
+There can only be a single **notification** at a time and if the last one has not been displayed yet, but a new notification is put into the system, the old one gets replaced. Notifications only get displayed after all messages have been sent to avoid them from interfering. Notifications are also not affected by **[shortcuts and replacements](#shortcuts-and-replacements)**
 
 Both messages and notifications have separate **[OSC endpoints](#pages---osc)** that can be targeted, it is recommended to use notifications when you want to display short information that is not as important *(like "now playing")*
 
-## Commands and Replacements
-Just like there is two different systems for textbox information, there is also two systems for text replacement, commands and replacements
+## Shortcuts and Replacements
+Just like there is two different systems for textbox information, there is also two systems for text replacement, shortcuts and replacements
 
 - **Replacements** simply replace parts or an entire message
-- **Commands** run some kind of function, not even displaying a message
+- **Shortcuts** run some kind of function, not even displaying a message
 
-If these are triggered can be configured in most cases. There usually is also a case-insensitive check box which allows commands and replacements to be detected no matter the capitalization
+If these are triggered can be configured in most cases. There usually is also a case-insensitive check box which allows shortcuts and replacements to be detected no matter the capitalization
 
-Replacements are applied before commands are, so in theory it is possible to trigger commands via replacements
+Replacements are applied before shortcuts are, so in theory it is possible to trigger shortcuts via replacements
 
 ### Replacements
 Replacements can be found on the **[speech page](#pages---speech)**, they execute in the following order:
@@ -104,7 +106,7 @@ Commands get run after replacements and are mostly hard-coded, they only trigger
 -  **OSC** can also executed and sent via commands, how to use this can be learnt **[here](#osc-commands)**
 
 ## Hotkeys
-Currenrly there is only one Hotkey:
+Currently there is only one Hotkey:
 - **Toggle recognition:** Alt+M
 
 ## OSC Commands
@@ -186,6 +188,11 @@ HOSCY supports VRChat's OscQuery, advertising itself to other services. This all
 
 ## Speech Recognition
 HOSCY has many different ways of recognizing speech (found on the **[speech page](#pages---speech)**, each single one has benefits and drawbacks:
+
+- **Whisper AI Recognizer**
+   - **Pros:** Local and free and incredibly good
+   - **Cons:** Can eat a bunch of CPU and GPU *(depending on model)*
+   - This recognizer runs on most **[these models](https://huggingface.co/ggerganov/whisper.cpp)** meaning it can run directly on your machine and is completely free. The larger the model, the higher the quality but also usage. I recommend this if your PC is capable
 
 - **Vosk Kaldi AI Recognizer**
 	- **Pros:** Local and free

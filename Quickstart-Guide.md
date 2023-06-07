@@ -12,10 +12,10 @@ I highly recommend immediately switching from the "Windows Recognizer" to one of
 ## A. Whisper AI Recognizer
 Whisper is a highly precise AI recognizer that uses both CPU and GPU for speech recognition
 1. Download an AI model **[here](https://huggingface.co/ggerganov/whisper.cpp)**
-        - If you have a powerful PC I recommend using **[Medium EN](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-medium.en.bin)** or **[Medium](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-medium.bin)** for multi-language needs
-        - For weaker PCs I recommend **[Base EN](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-base.en.bin)** or **[Base](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-base.bin)**
-        - Alternatively you could also go for a middle ground with **[Small EN](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-small.en.bin)** or **[Small](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-small.bin)**
-        - Worst case scenario you can also use **[Tiny EN](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-tiny.en.bin)** or **[Tiny](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-tiny.bin)**
+ - If you have a powerful PC I recommend using **[Medium EN](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-medium.en.bin)** or **[Medium](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-medium.bin)** for multi-language needs
+ - For weaker PCs I recommend **[Base EN](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-base.en.bin)** or **[Base](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-base.bin)**
+ - Alternatively you could also go for a middle ground with **[Small EN](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-small.en.bin)** or **[Small](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-small.bin)**
+ - Worst case scenario you can also use **[Tiny EN](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-tiny.en.bin)** or **[Tiny](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-tiny.bin)**
 2. Unzip the files
 3. Go to the "Speech" Page and press the button "Edit list" next to the "AI Model" dropdown
 4. Add the path of the .bin file, close the window and select the model in the dropdown
